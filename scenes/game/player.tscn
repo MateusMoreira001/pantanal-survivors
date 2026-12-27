@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://uqjqjrdy888w"]
+
+[ext_resource type="Script" uid="uid://3gbo1cgqx0db" path="res://scenes/player/player.gd" id="1_6w7gq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x7p2l"]
+size = Vector2(24, 24)
+
+[node name="player" type="CharacterBody2D" unique_id=1391895136]
+position = Vector2(1280, 1280)
+motion_mode = 1
+script = ExtResource("1_6w7gq")
+
+[node name="Placeholder" type="ColorRect" parent="." unique_id=1571517055]
+offset_left = -12.0
+offset_top = -12.0
+offset_right = 12.0
+offset_bottom = 12.0
+mouse_filter = 2
+color = Color(0.65882355, 0.48235294, 0.30980393, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=373876037]
+shape = SubResource("RectangleShape2D_x7p2l")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=854141402]
+process_callback = 0
+limit_left = 0
+limit_top = 0
+limit_right = 2560
+limit_bottom = 2560
